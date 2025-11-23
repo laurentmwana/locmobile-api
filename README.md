@@ -1,8 +1,8 @@
-# Guest-to-Guest API
+# Locmobile API
 
-![Guest-to-Guest Logo](docs/logo.png)
+![Locmobile Logo](docs/logo.png)
 
-**Guest-to-Guest** is a SaaS platform for intelligent event and invitation management.  
+**Locmobile** is a SaaS platform for intelligent event and invitation management.  
 This is the **backend API** built with **Symfony 7** and **API Platform**, providing a robust system for managing events, guests, check-ins, and terminals.
 
 ---
@@ -41,8 +41,8 @@ This is the **backend API** built with **Symfony 7** and **API Platform**, provi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/laurentmwana/guest-to-guest-api.git
-cd guest-to-guest-api
+git clone https://github.com/laurentmwana/Locmobile-api.git
+cd Locmobile-api
 ```
 
 ### 2. Install dependencies
@@ -85,5 +85,5 @@ JWT_PUBLIC_KEY="%kernel.project_dir%/config/jwt/public.pem"
 
 ## Contact
 
-Support: `support@guest-to-guest.com`
-Official website: [https://guest-to-guest.com](https://guest-to-guest.com)
+Support: `support@Locmobile.com`
+Official website: [https://Locmobile.com](https://Locmobile.com)
